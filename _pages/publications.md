@@ -128,6 +128,30 @@ author_profile: true
                 <a href="../files/publications/2024/[Wang 2024 Huawei][Full Issue] Machine Learning in Communications - A Road to Intelligent Transmission and Processing.pdf">[Full Issue Access]</a>
             </li> 
         </ol>
+    <h3 id="pt">&emsp;Positioning and Tracking</h3>
+        <ol reversed>		<!-- u: unordered, l: list-->
+            <li>
+                <a href="https://arxiv.org/abs/2512.09098">A New Particle Filter for Radar Target Tracking and Its Application to MIMO-OFDM ISAC</a>
+                <br>
+                <b>Shixiong Wang</b>, Wei Dai, and Geoffrey Ye Li
+                <br>
+                IEEE Transactions on Signal Processing, Nov 2026
+                <br>
+                <a href="../files/publications/2026/[Wang 2026 TSP] A New Particle Filter for Radar Target Tracking and Its Application to MIMO-OFDM ISAC.pdf">[Paper]</a>
+                <a href="https://github.com/Spratm-Asleaf/PF-SLTR-MIMO-OFDM">[Codes]</a>
+            </li> 
+            <li>
+                <a href="https://ieeexplore.ieee.org/document/9427087">Denoising, Outlier/Dropout Correction, and Sensor Selection in Range-Based Positioning
+</a>
+                <br>
+                <b>Shixiong Wang</b>, Zhongming Wu, and Andrew Lim
+                <br>
+                IEEE Transactions on Instrumentation and Measurement, Vol. 70, pp. 1-13, May 2021
+                <br>
+                <a href="../files/publications/2021/[Wang 2021 TIM] Range Based Positioning.pdf">[Paper]</a>
+                <a href="https://github.com/Spratm-Asleaf/Range-Correction">[Codes]</a>
+            </li> 
+        </ol>
     <h3 id="ts">&emsp;Time Series</h3>
         <ol reversed>		<!-- u: unordered, l: list-->
             <li>
@@ -139,20 +163,6 @@ author_profile: true
                 <br>
                 <a href="../files/publications/2021/[Wang 2021 TIM] Model for Nonstationary Time Series.pdf">[Paper]</a>
                 <a href="https://github.com/Spratm-Asleaf/TVLAP-KF">[Codes]</a>
-            </li> 
-        </ol>
-    <h3 id="pt">&emsp;Positioning and Tracking</h3>
-        <ol reversed>		<!-- u: unordered, l: list-->
-            <li>
-                <a href="https://ieeexplore.ieee.org/document/9427087">Denoising, Outlier/Dropout Correction, and Sensor Selection in Range-Based Positioning
-</a>
-                <br>
-                <b>Shixiong Wang</b>, Zhongming Wu, and Andrew Lim
-                <br>
-                IEEE Transactions on Instrumentation and Measurement, Vol. 70, pp. 1-13, May 2021
-                <br>
-                <a href="../files/publications/2021/[Wang 2021 TIM] Range Based Positioning.pdf">[Paper]</a>
-                <a href="https://github.com/Spratm-Asleaf/Range-Correction">[Codes]</a>
             </li> 
         </ol>
 <h2 id="sml">Statistical Machine Learning</h2>
@@ -231,14 +241,6 @@ author_profile: true
             <a href="https://arxiv.org/abs/2311.05532">Uncertainty-Aware Bayes' Rule and Its Applications</a>
             <br>
             <b>Shixiong Wang</b>
-            <br>
-            Under Submission
-            <!--Submitted on 8 Nov 2023-->
-        </li> 
-        <li>
-            <a href="https://arxiv.org/abs/2512.09098">A New Particle Filter for Target Tracking in MIMO OFDM Integrated Sensing and Communications</a>
-            <br>
-            <b>Shixiong Wang</b>, Wei Dai, and Geoffrey Ye Li
             <br>
             Under Submission
             <!--Submitted on 8 Nov 2023-->
