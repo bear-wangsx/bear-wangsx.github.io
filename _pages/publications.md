@@ -131,13 +131,13 @@ author_profile: true
     <h3 id="pt">&emsp;Positioning and Tracking</h3>
         <ol reversed>		<!-- u: unordered, l: list-->
             <li>
-                <a href="https://arxiv.org/abs/2512.09098">A New Particle Filter for Radar Target Tracking and Its Application to MIMO-OFDM ISAC</a>
+                <a href="https://ieeexplore.ieee.org/document/11828177">A New Particle Filter for Target Tracking in MIMO OFDM Integrated Sensing and Communications</a>
                 <br>
                 <b>Shixiong Wang</b>, Wei Dai, and Geoffrey Ye Li
                 <br>
-                IEEE Transactions on Signal Processing, Nov 2026
+                IEEE Transactions on Signal Processing, Dec 2026
                 <br>
-                <a href="../files/publications/2026/[Wang 2026 TSP] A New Particle Filter for Radar Target Tracking and Its Application to MIMO-OFDM ISAC.pdf">[Paper]</a>
+                <a href="../files/publications/2026/[Wang 2026 TSP] A New Particle Filter for Target Tracking in MIMO OFDM Integrated Sensing and Communications.pdf">[Paper]</a>
                 <a href="https://github.com/Spratm-Asleaf/PF-SLTR-MIMO-OFDM">[Codes]</a>
             </li> 
             <li>
